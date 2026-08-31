@@ -20,7 +20,7 @@
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/[YOUR_USERNAME]/dns-resolver.git
+git clone https://github.com/rasif-dev/dns-resolver.git
 cd dns-resolver
 python3 resolver.py named.root.txt 5 53000
 ```
@@ -100,7 +100,7 @@ dns-resolver/
 
 **Raheel Asif**  
 Computer Science @ UNSW Sydney (WAM: 76.4, Distinction)  
-[LinkedIn](https://linkedin.com/in/[YOUR_LINKEDIN]) | [GitHub](https://github.com/[YOUR_USERNAME])
+[LinkedIn](https://linkedin.com/in/rasif-dev) | [GitHub](https://github.com/rasif-dev)
 
 ---
 

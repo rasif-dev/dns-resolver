@@ -80,6 +80,7 @@ dns-resolver/
 ├── resolver.py          # Main resolver logic
 ├── parser.py            # DNS wire format parser (RFC 1035)
 ├── named.root           # Root hints file
+├── Report.pdf           # Comprehensive report of this project
 └── README.md            # This file
 ```
 

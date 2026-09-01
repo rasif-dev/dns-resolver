@@ -22,7 +22,7 @@
 ```bash
 git clone https://github.com/rasif-dev/dns-resolver.git
 cd dns-resolver
-python3 resolver.py named.root.txt 5 53000
+python3 resolver.py named.root 5 53000
 ```
 
 ---
@@ -32,7 +32,7 @@ python3 resolver.py named.root.txt 5 53000
 ### Start the resolver
 
 ```bash
-python3 resolver.py named.root.txt 5 53000
+python3 resolver.py named.root 5 53000
 # Listening on port: 53000
 ```
 
@@ -65,7 +65,7 @@ unsw.edu.au.     47     IN  A   18.67.93.113
 
 ## 🧠 How It Works
 
-1. **Root Hints:** Starts with the root server IPs from `named.root.txt`.
+1. **Root Hints:** Starts with the root server IPs from `named.root`.
 2. **Iterative Resolution:** Follows referrals from root → TLD → authoritative NS.
 3. **CNAME Chasing:** Follows CNAME chains up to 10 hops.
 4. **Caching:** Stores resolved records with TTL-based expiration.
@@ -79,8 +79,7 @@ unsw.edu.au.     47     IN  A   18.67.93.113
 dns-resolver/
 ├── resolver.py          # Main resolver logic
 ├── parser.py            # DNS wire format parser (RFC 1035)
-├── named.root.txt       # Root hints file
-├── requirements.txt     # No external dependencies
+├── named.root           # Root hints file
 └── README.md            # This file
 ```
 
